@@ -16,12 +16,12 @@ require (
 	github.com/aws/smithy-go v1.28.5
 	github.com/google/uuid v1.6.0
 	github.com/mileusna/useragent v1.3.5
-	github.com/pb33f/libopenapi v0.41.6
+	github.com/pb33f/libopenapi v0.44.0
 	github.com/pb33f/libopenapi-validator v0.16.1
 	github.com/redis/go-redis/v9 v9.23.0
 	github.com/sqids/sqids-go v0.4.1
 	golang.org/x/net v0.61.0
-	golang.org/x/sync v0.24.0
+	golang.org/x/sync v0.25.0
 )
 
 require (
@@ -45,8 +45,8 @@ require (
 	github.com/buger/jsonparser v1.1.2 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/go-openapi/jsonpointer v1.0.2 // indirect
-	github.com/pb33f/go-yaml v0.1.1 // indirect
-	github.com/pb33f/jsonpath v0.8.4 // indirect
+	github.com/pb33f/go-yaml v0.2.0 // indirect
+	github.com/pb33f/jsonpath v0.8.5 // indirect
 	github.com/pb33f/jsonschema/v6 v6.0.3 // indirect
 	github.com/pb33f/ordered-map/v2 v2.3.2 // indirect
 	github.com/yuin/gopher-lua v1.1.1 // indirect
