@@ -41,7 +41,7 @@ services:
     ports: ["127.0.0.1:8000:8000"]
 
   valkey:
-    image: valkey/valkey:9.0.6-alpine3.24@sha256:187679e3bd4036959631e3f03983ab2ba503ab21e6fd0454d508e909db2ee989
+    image: valkey/valkey:9.2.1-alpine3.24@sha256:3ad5a213cb1bc2fd4a113c89b6248a88655a6bf1dda69519d04e03cd3e3d2742
     command: ["valkey-server", "--save", "", "--appendonly", "no"]
     ports: ["127.0.0.1:6379:6379"]
     healthcheck:
