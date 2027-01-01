@@ -6,7 +6,7 @@
 # Build args carry no secrets: SERVICE, VERSION (scripts/version.sh, e.g.
 # v0.1.0+3b2d556f3a67) and REVISION (the 12-character git SHA).
 
-FROM --platform=$BUILDPLATFORM golang:1.27.2-trixie@sha256:47667934874913a449b96faa7ef4777fa285d9ec29126ee80ed61c45b7cccf0e AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-trixie@sha256:9e90ede802d84ae4c908cea5ebd9751386bd5c925d94e51c45b38844341e4e50 AS build
 ARG TARGETOS
 ARG TARGETARCH
 ARG SERVICE
